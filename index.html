@@ -1,0 +1,231 @@
+```html
+<!doctype html>
+<html>
+  <head>
+    <title>Kenyan Recipe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        padding: 2rem;
+        background-color: #fff;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        color: #470358;
+        font-size: 2.5rem;
+        font-weight: bold;
+        line-height: 1.1;
+        margin-bottom: 0.5rem;
+      }
+
+      h1 span {
+        text-decoration: underline;
+        text-decoration-color: orange;
+      }
+
+      .title-line {
+        width: 120px;
+        border: 2px solid orange;
+        margin-bottom: 1.5rem;
+      }
+
+      h2 {
+        color: red;
+        font-size: 1.8rem;
+        text-shadow: 3px 3px 3px black;
+        margin-bottom: 0.8rem;
+        width: 100%;
+      }
+
+      p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+      }
+
+      .chicken {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 5px solid red;
+        display: block;
+        margin-bottom: 1.5rem;
+        object-fit: cover;
+      }
+
+      h3 {
+        font-size: 1.3rem;
+        border-left: 4px solid #470358;
+        padding-left: 0.6rem;
+        margin-bottom: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      ul {
+        list-style-type: none;
+        padding: 0;
+        width: 60%;
+        margin-bottom: 1.5rem;
+      }
+
+      ul li {
+        padding: 8px 0;
+        border-bottom: 1px solid gray;
+        font-size: 1rem;
+      }
+
+      ol {
+        padding-left: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      ol li {
+        padding: 0.3rem 0;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .logo {
+        width: 120px;
+        margin-top: 1rem;
+        display: block;
+      }
+
+      .footer {
+        font-size: 0.9rem;
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid #cccccc;
+        color: #333;
+        line-height: 2;
+      }
+
+      .heart {
+        color: red;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 1.5rem;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        h2 {
+          font-size: 1.5rem;
+        }
+
+        .chicken {
+          width: 160px;
+          height: 160px;
+        }
+
+        ul {
+          width: 80%;
+        }
+      }
+
+      @media (max-width: 480px) {
+        body {
+          padding: 1rem;
+        }
+
+        h1 {
+          font-size: 1.8rem;
+        }
+
+        h2 {
+          font-size: 1.3rem;
+        }
+
+        p {
+          font-size: 0.95rem;
+        }
+
+        .chicken {
+          width: 140px;
+          height: 140px;
+        }
+
+        ul {
+          width: 100%;
+        }
+
+        ol {
+          padding-left: 1rem;
+        }
+
+        .footer {
+          font-size: 0.8rem;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>KENYAN <br /><span>RECIPE</span></h1>
+      <hr class="title-line" />
+
+      <h2>Chicken Stew</h2>
+
+      <p>
+        This chicken is a <strong>delicacy</strong> all across Kenya. Here's how
+        to prepare it
+      </p>
+
+      <img class="chicken" src="chicken.jpg" alt="image of a chicken" />
+
+      <div>
+        <h3>Ingredients</h3>
+        <ul>
+          <li>Kienyenji</li>
+          <li>Garlic</li>
+          <li>Onion</li>
+          <li>Tomatoes</li>
+          <li>Salt to taste</li>
+          <li>Cooking oil</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Procedure</h3>
+        <ol>
+          <li>Boil the chicken with salt, garlic, and ginger till tender.</li>
+          <li>In a pan, heat oil till hot.</li>
+          <li>Add your boiled chicken in batches. Fry till brown.</li>
+          <li>In a sufuria, fry onion till it starts browning.</li>
+          <li>Add in your chicken and stir.</li>
+          <li>Add blended tomatoes and cover the sufuria.</li>
+          <li>Cook under low heat till tomatoes are fully cooked.</li>
+          <li>Add a little water. Let it simmer for some minutes.</li>
+          <li>Garnish with dhania.</li>
+        </ol>
+
+        <img class="logo" src="logo.jpg" alt="image of a logo" />
+      </div>
+
+      <div class="footer">
+        &copy; 2021 Kenyan meals <br />
+        created with <span class="heart">❤️</span> moses odhiambo
+      </div>
+    </div>
+  </body>
+</html> 
